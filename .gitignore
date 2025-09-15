@@ -1,3 +1,10 @@
 service-account-keys/
 .vscode/
 scratch/
+/composer/local-cc-dev/*
+!/composer/local-cc-dev/requirements.txt
+composer-local-dev/
+*.jar
+jars/
+*.png
+pip-install.sh
